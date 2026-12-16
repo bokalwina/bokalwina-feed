@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 08:08">
+<yml_catalog date="2026-12-16 04:12">
 <shop>
 <name>Бокалвина</name>
 <company>Бокалвина</company>
@@ -169,28 +169,6 @@
 <name>Zalto Bourgogne - 6 шт (набор)</name>
 <vendor>Zalto</vendor>
 <description><![CDATA[Для вин с темпераментомСила. Страсть. Послевкусие.]]></description>
-<param name="Количество">6 шт (набор)</param>
-</offer>
-<offer id="959363777902" group_id="509840809972" available="true">
-<url>https://bokalwina.ru/zalto_champagne?editionuid=959363777902</url>
-<price>14000</price>
-<currencyId>RUR</currencyId>
-<categoryId>3</categoryId>
-<picture>https://static.tildacdn.com/stor3632-3634-4231-b135-383439366431/cd75c0017e00810763e58b6e9dc07126.png</picture>
-<name>Zalto Champagne - 2 шт</name>
-<vendor>Zalto</vendor>
-<description><![CDATA[Бокалы-певцыВ них шампанское поёт хрустальными трелями пузырьков. Для праздников, что сами себя создают.]]></description>
-<param name="Количество">2 шт</param>
-</offer>
-<offer id="400744471592" group_id="509840809972" available="true">
-<url>https://bokalwina.ru/zalto_champagne?editionuid=400744471592</url>
-<price>40000</price>
-<currencyId>RUR</currencyId>
-<categoryId>3</categoryId>
-<picture>https://static.tildacdn.com/stor3632-3634-4231-b135-383439366431/cd75c0017e00810763e58b6e9dc07126.png</picture>
-<name>Zalto Champagne - 6 шт (набор)</name>
-<vendor>Zalto</vendor>
-<description><![CDATA[Бокалы-певцыВ них шампанское поёт хрустальными трелями пузырьков. Для праздников, что сами себя создают.]]></description>
 <param name="Количество">6 шт (набор)</param>
 </offer>
 <offer id="450363322242" group_id="954310727422" available="true">
@@ -1092,28 +1070,6 @@
 <vendor>Nachtmann</vendor>
 <description><![CDATA[Коллекция Punk от Nachtmann: смелый дизайн с безупречным качеством]]></description>
 <param name="Количество">4 шт</param>
-</offer>
-<offer id="518277460602" group_id="597199797182" available="true">
-<url>https://bokalwina.ru/zalto_balance?editionuid=518277460602</url>
-<price>15500</price>
-<currencyId>RUR</currencyId>
-<categoryId>3</categoryId>
-<picture>https://static.tildacdn.com/stor3231-3732-4363-b933-663439613338/5acb54f513f398adeb9069195afcc7a6.jpg</picture>
-<name>Zalto Balance - 2 шт</name>
-<vendor>Zalto</vendor>
-<description><![CDATA[Идеален для зрелых вин.Он создан для выдержанных красных и белых, выдержанных в бочке, а также для сложного игристого и шампанского с долгой выдержкой на осадке.]]></description>
-<param name="Количество">2 шт</param>
-</offer>
-<offer id="753042710492" group_id="597199797182" available="true">
-<url>https://bokalwina.ru/zalto_balance?editionuid=753042710492</url>
-<price>46500</price>
-<currencyId>RUR</currencyId>
-<categoryId>3</categoryId>
-<picture>https://static.tildacdn.com/stor3231-3732-4363-b933-663439613338/5acb54f513f398adeb9069195afcc7a6.jpg</picture>
-<name>Zalto Balance - 6 шт (набор)</name>
-<vendor>Zalto</vendor>
-<description><![CDATA[Идеален для зрелых вин.Он создан для выдержанных красных и белых, выдержанных в бочке, а также для сложного игристого и шампанского с долгой выдержкой на осадке.]]></description>
-<param name="Количество">6 шт (набор)</param>
 </offer>
 <offer id="422285340142" group_id="422285340142" available="true">
 <url>https://bokalwina.ru/tproduct/2233332781-422285340142-lehmann-sydney-stakani-dlya-viski-i-kokt</url>
