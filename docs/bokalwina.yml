@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26 12:59">
+<yml_catalog date="2026-12-26 19:25">
 <shop>
 <name>Бокалвина</name>
 <company>Бокалвина</company>
@@ -1004,7 +1004,7 @@
 </offer>
 <offer id="316426947932" group_id="820590466562" available="true">
 <url>https://bokalwina.ru/highland?editionuid=316426947932</url>
-<price>5000</price>
+<price>5500</price>
 <oldprice>6500</oldprice>
 <currencyId>RUR</currencyId>
 <categoryId>8</categoryId>
